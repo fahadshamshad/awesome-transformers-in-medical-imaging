@@ -782,7 +782,11 @@ Reza Azad, Amirhossein Kazerouni, Moein Heidari, Ehsan Khodapanah Aghdam, Amiral
 *Edward Vendrow, Ethan Schonfeld.*<br>
  [[PDF](https://arxiv.org/abs/2205.02841)]
  
-   **Bootstrapping Large Language Models for Radiology Report Generation.** [24th Mar., 2024].[AAAI, 2024]<br>
+   **MAIRA-2: Grounded Radiology Report Generation** [6th Jun., 2024].<br>
+*Shruthi Bannur, Kenza Bouzid, Daniel C. Castro, Anton Schwaighofer, Anja Thieme, Sam Bond-Taylor, Maximilian Ilse, Fernando Perez-Garcia, Valentina Salvatelli, Harshita Sharma, Felix Meissen, Mercy Ranjit, Shaury Srivastav, Anjana Shanker, Suvrankar Datta, Matthew P. Lungren, Stephanie L. Hyland, Javier Alvarez-Valle, Ozan Oktay.*<br>
+[[PDF](https://arxiv.org/abs/2406.04449)]
+
+**Bootstrapping Large Language Models for Radiology Report Generation.** [24th Mar., 2024].[AAAI, 2024]<br>
 *Chang Liu, Yuanhe Tian, Weidong Chen, Yan Song, Yongdong Zhang.*<br>
  [[PDF](https://ojs.aaai.org/index.php/AAAI/article/view/29826)] [[Github](https://github.com/synlp/R2-LLM)]
  
